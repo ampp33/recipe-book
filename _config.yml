@@ -1,8 +1,8 @@
 # Site settings
 title: Recipe Book
 description: A collection of family recipes
-baseurl: "" # For project pages, use "/repository-name"
-url: "" # Will be set by GitHub Pages
+baseurl: "/recipe-book" # For project pages, use "/repository-name"
+url: "https://ampp33.github.io" # Will be set by GitHub Pages
 
 # Collections configuration (enables auto-generation)
 collections:
