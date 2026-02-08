@@ -1,0 +1,27 @@
+# Site settings
+title: Recipe Book
+description: A collection of family recipes
+baseurl: "" # For project pages, use "/repository-name"
+url: "" # Will be set by GitHub Pages
+
+# Collections configuration (enables auto-generation)
+collections:
+  recipes:
+    output: true
+    permalink: /recipes/:title/
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "recipes"
+    values:
+      layout: "recipe"
+
+# GitHub Pages configuration
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Build settings
+markdown: kramdown
