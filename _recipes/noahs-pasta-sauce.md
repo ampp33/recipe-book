@@ -1,53 +1,60 @@
 ---
-title: "Noah's Pasta Sauce Recipe"
-description: "A delicious homemade pasta sauce with rich tomato flavor and aromatic herbs"
+title: "Noah's Definitely Stolen Spaghetti Sauce"
+description: "A rich, slow-simmered tomato sauce with Italian sausage - the secret stolen family recipe"
 date: 2026-02-08
 prep_time: "15 minutes"
-cook_time: "45 minutes"
-total_time: "1 hour"
-servings: 4
+cook_time: "3 hours"
+total_time: "3 hours 15 minutes"
+servings: 6
 category: "Main Dish"
 tags:
   - pasta
   - sauce
   - italian
-  - dinner
+  - sausage
+  - slow-cooked
 ---
 
 ## Ingredients
 
-- 2 tablespoons olive oil
-- 1 medium onion, finely diced
-- 3 cloves garlic, minced
-- 1 can (28 oz) crushed tomatoes
-- 2 tablespoons tomato paste
-- 1 teaspoon dried basil
-- 1 teaspoon dried oregano
-- 1/2 teaspoon red pepper flakes (optional)
-- 1 teaspoon sugar (to balance acidity)
-- Salt and pepper to taste
-- Fresh basil leaves for garnish
-- Grated Parmesan cheese for serving
+- 5 cloves fresh garlic
+- 1 medium yellow/sweet onion
+- Olive oil
+- Crushed red pepper (optional)
+- 8oz can tomato paste
+- 3 x 28oz cans whole peeled tomatoes
+- Fresh basil (optional, but good)
+- 3lbs Ground Italian sausage or Beef
+- Italian seasoning
+- Salt
+- Pepper
 
 ## Instructions
 
-1. **Prepare the aromatics**: Heat olive oil in a large saucepan over medium heat. Add the diced onion and cook until softened and translucent, about 5-7 minutes, stirring occasionally.
+1. **Prep the aromatics**: Dice onion and dice/mince/press garlic.
 
-2. **Add garlic**: Add the minced garlic and cook for about 1 minute, stirring constantly, until fragrant. Be careful not to burn the garlic.
+2. **Brown the meat**: Brown meat with olive oil
 
-3. **Build the sauce**: Stir in the crushed tomatoes and tomato paste. Mix well to combine all ingredients.
+3. **Add heat (optional)**: Add red pepper flake if desired. You can also add this later if you're worried about the amount.
 
-4. **Season**: Add dried basil, oregano, red pepper flakes (if using), and sugar. Season with salt and pepper to taste.
+4. **Cook the onion**: Add onion and cook until translucent-ish.
 
-5. **Simmer**: Reduce heat to low and let the sauce simmer uncovered for 30-40 minutes, stirring occasionally. The sauce should thicken and the flavors will meld together beautifully.
+5. **Toast the garlic**: Make a pocket on the bottom of the pan and add olive oil and the garlic. Lightly toast until fragrant, about 30 seconds.
 
-6. **Adjust seasonings**: Taste the sauce and adjust salt, pepper, or herbs as needed.
+6. **Add tomatoes**: Add cans of whole tomatoes, liquid and all. Add one 28oz can of water.
 
-7. **Serve**: Toss with your favorite cooked pasta, garnish with fresh basil leaves, and top with grated Parmesan cheese.
+7. **Add paste and basil**: Add a can of tomato paste and fresh basil.
+
+8. **Break up tomatoes**: Get sauce up to a boil and then simmer while using either the back of a wooden spoon or a potato masher to pop the whole tomatoes into chunks. Get this to whatever consistency you like, just be sure to squish all the tomatoes so you don't serve someone a whole tomato.
+
+9. **Reduce the sauce**: Simmer the sauce (either low and slow if you have time, or hot and fast with lots of stirring and a long spoon or oven mitt) until reduced by half / preferred thickness of sauce, stirring occasionally.
+
+10. **Season and serve**: Add seasonings like salt, pepper, and Italian seasoning until it's good, and serve!
 
 ## Notes
 
-- **Make ahead**: This sauce can be made up to 5 days in advance and stored in an airtight container in the refrigerator. The flavor actually improves after sitting overnight!
-- **Freezing**: Freeze in portions for up to 3 months. Thaw in the refrigerator overnight before reheating.
-- **Variations**: Add Italian sausage, ground beef, or mushrooms for extra heartiness.
-- **Wine pairing**: Goes wonderfully with a medium-bodied red wine like Chianti or Sangiovese.
+- **Sausage options**: Can use mild or hot Italian sausage. You can also buy Italian brats and remove the casing.
+- **Heat level**: Start with less red pepper flake - you can always add more later.
+- **Cooking method**: Low and slow is ideal if you have 3 hours, but you can cook it faster with more frequent stirring.
+- **Safety tip**: Use a long spoon or oven mitt when stirring hot sauce to avoid splatters.
+- **Consistency**: The sauce should reduce by about half. Adjust cooking time based on your preferred thickness.
