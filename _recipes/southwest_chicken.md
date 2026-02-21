@@ -18,6 +18,10 @@ tags:
 
 ## Ingredients
 
+### Protein
+
+- 2 lbs chicken tenders, whole, trimmed
+
 ### Seasoned Breadcrumbs
 
 - 12 Tbsp. Panko
@@ -41,16 +45,19 @@ tags:
 
 ## Instructions
 
-1. **Grind the spices**: Combine in a spice grinder the salt, sugar, chili pepper powder, tomato powder, cumin, onion, garlic, paprika, and celery seed. Grind into a fine powder.
+0. **Preheat Oven** Preheat the oven to 375 F
 
-2. **Make the breadcrumb blend**: In a small mixing bowl, stir together the seasoning blend, breadcrumbs, and olive oil until well blended. Set aside.
+1. **Combine Seasoning**: Combine all items in the **Seasoned Breadcrumbs** and **Cheese Blend** lists in a large bowl
 
-3. **Make the cheese blend**: In a medium mixing bowl, combine all cheeses and flour until blended and cheeses are completely coated. Set aside.
+2. **Prepare Cooking Sheet**: Line a large baking sheet with tin foil and spray with cooking spray
 
-4. **Use**: This is now ready to be used in Homemade Organic Copycat Fresh Take Southwest Three Cheese Taco Salad. Enjoy!
+4. **Season Chicken**: Press each chicken tender into the seasoning mix, ensuring a light coating, and place each piece of chicken separated on the baking sheet
+
+5. **Bake**: Bake for 29 minutes
+
+6. **Serve**: Remove chicken from oven, serve immediately
 
 ## Notes
 
 - **Breadcrumb choice**: Either panko-style or fine breadcrumbs work — panko will give a crunchier texture.
-- **Mozzarella tip**: Be sure to strain the mozzarella well before shredding to avoid excess moisture in the cheese blend.
 - **Flour coating**: Tossing the cheese in flour helps it adhere and melt evenly when used in cooking.
