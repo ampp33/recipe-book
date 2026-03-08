@@ -1,5 +1,5 @@
 ---
-title: "Baked Fried Chicken"
+title: "Copycat KFC Chicken (Sorta)"
 description: "Crispy baked chicken tenderloins coated in seasoned flour and butter - all the flavor of fried chicken without the frying"
 date: 2026-03-08
 prep_time: "30 minutes"
